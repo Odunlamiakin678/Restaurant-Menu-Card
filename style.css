@@ -1,0 +1,145 @@
+body{
+    background-color:rgb(209, 182, 28);
+}
+
+*{
+    margin:0px;
+    padding:0px;
+}
+
+h1{
+    position:relative;
+    text-align:center;
+    color:solid white;
+    font-family: Arial, Helvetica, sans-serif;
+    top:0px;
+
+}
+
+header{
+    background-color:rgb(19, 85, 19);
+    color:white;
+    border-radius: 10px;
+}
+
+.menu{
+    position: relative;
+    top:30px;
+    border: solid white;
+    display:inline-block;
+    border-radius:10px;
+    background-color: green;
+    color:white;
+}
+
+a{
+    text-decoration:none;
+    position:relative;
+    padding-left: 15px;
+    padding-right:15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color:white;
+}
+
+a:hover{
+    color:antiquewhite;
+    cursor: pointer;
+}
+
+.card{
+    position:relative;
+    left:750px;
+    top:30px
+}
+
+img{
+    border-radius: 60px;
+    box-shadow: solid white;
+}
+
+.card div{
+    position:relative;
+    top:0px;
+    left:10px;
+    border: solid black;
+    display: block;
+    max-width: max-content;
+    border-radius: 10px;
+    background-color:rgb(19, 85, 19);
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-container{
+    position:absolute;
+    margin-top: 120px;
+    top:50px;
+    left:30px;
+    border:solid rgb(19, 85, 19);
+    border-radius: 10px;
+}
+
+.form-container  form{
+    padding-top: 10px;
+
+}
+
+form div{
+    padding-bottom: 20px;
+}
+
+form ~div{
+    margin-left: 250px;
+    padding-bottom: 10px;
+}
+
+button{
+    padding: 5px 20px;
+    border-radius: 10px;
+    background-color: green;
+    color:white;
+}
+
+button:hover{
+    background-color: white;
+    color:green;
+    cursor:pointer;
+}
+
+.form-container >h2{
+    position:relative;
+    left:110px;
+}
+
+{
+    position: relative;
+    left:30px;
+}
+
+.name{
+    position:relative;
+    padding-left:10px;
+}
+
+[type="text"]{
+    position: relative;
+    padding:3px;
+    width: 270px;
+    background-color: green;
+    color:white;
+    border-radius:10px;
+}
+
+.footer{
+    background-color:rgb(19, 85, 19);
+    color:white;
+    border-radius:10px;
+    position:relative;
+    top:40px;
+    padding:10px 0 10px 0;
+
+}
+
+.footer h2{
+    padding-left:15px;
+}
